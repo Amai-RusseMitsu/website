@@ -1,0 +1,38 @@
+{
+  "author_id": "pp5vORAAAAAJ",
+  "log": [
+    {
+      "date": "2026-12-16",
+      "citations": 77,
+      "h_index": 3,
+      "i10_index": 1
+    }
+  ],
+  "updated": "2026-12-16",
+  "per_year": [
+    {
+      "year": 2021,
+      "citations": 1
+    },
+    {
+      "year": 2022,
+      "citations": 7
+    },
+    {
+      "year": 2023,
+      "citations": 17
+    },
+    {
+      "year": 2024,
+      "citations": 11
+    },
+    {
+      "year": 2025,
+      "citations": 23
+    },
+    {
+      "year": 2026,
+      "citations": 18
+    }
+  ]
+}

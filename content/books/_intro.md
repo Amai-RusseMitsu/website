@@ -1,0 +1,1 @@
+I travel 1h 30 min every day, amounting to more than 10 hours every week. That's enough to complete a book a week! So here's my book blog to keep myself accountable and share my book recommendations with my friends.
