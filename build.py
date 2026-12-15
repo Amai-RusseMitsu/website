@@ -50,7 +50,7 @@ MARKER = "<!-- GENERATED FILE."
 
 SITE_NAME = "Russell YANG Qi Xun"       # shown in the banner
 TAB_NAME = "Russell Yang"               # shown in the browser tab, after the page name
-FOOTER_NAME = "Russell Q.X. Yang"       # shown in the copyright line
+FOOTER_NAME = "Russell YANG Qi Xun"      # shown in the copyright line
 TAGLINE = "Physicist"
 NAV = [("Home", "index.html"), ("Research", "research.html"), ("CV", "cv.html"),
        ("Blog", "blog.html"), ("Book Club", "bookclub.html")]
