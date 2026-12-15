@@ -1,0 +1,8 @@
+title: Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns
+author: John C. Bogle
+date: 2023-08-22
+cover: bookclub/books/little_investing_book_bogle.jpg
+---
+Very often I find myself chasing returns. In retrospect, my personal philosophy to investing should be such that the bulk of my time is dedicated to works I'm most passionate about. John Bogle created Vanguard because he recognized the effects costs have on one's investments. He advocates for simplicity and safety. Many feel investing needs to be complicated; if we aren't putting in their homework then we don't deserve their returns. I argue on the contrary that the hardest thing in investing is sticking to a good and conservative plan - for the greatest enemy of good plan is the dream of a perfect plan (Quote by Carl von Clausewitz)
+
+Now, I call myself a Boglehead! Proudly so too. He stresses that a large majority and active managers are unable to beat the S&P500. These are individuals who have a top-notch education, Bloomberg terminals and supercomputers with nanosecond delay. If they cannot turn a profit by stock picking or fancy strategies then it is unlikely (without luck) that I will be able to generate alpha over the market. A great and surefire strategy is to buy the haystack instead of finding the needle. 95% of your investments should be in a well-diversified low-cost index fund. The other 5% acts as a possible generation of alpha and to learn about companies you otherwise would not have heard of. And of course to soothe the itchy trigger finger I'm sure all investors can relate to.
